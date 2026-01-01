@@ -32,7 +32,7 @@ python scraper.py
 ```
 *Note: You can change `headless=False` to `headless=True` in `scraper.py` if running on a server without a display.*
 
-**Important before publishing:**
+**Important before publishing elsewhere:**
 - `jobs.db` and any HTML snapshots are runtime files and should not be published to a public repository. They are included in `.gitignore`.
 - Do not commit your ScrapingDog API key or any other secrets. The scraper asks for the ScrapingDog key interactively at runtime.
 
