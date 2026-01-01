@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.envrc
+
+# Editor directories
+.vscode/
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Local SQLite DB created at runtime
+jobs.db
+
+# Saved HTML snapshots (move to external storage or snapshots/ and ignore)
+*.html
+snapshots/
+
+jobs.db
+
